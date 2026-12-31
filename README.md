@@ -1,27 +1,12 @@
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/header-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header.svg" width="100%" alt="High Torque FOC based Robotic Actuator Driver. A TMC6200 motor driver board, designed, soldered and running a motor.">
-</picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/header-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header.svg" width="100%" alt="High Torque FOC based Robotic Actuator Driver. A TMC6200 motor driver board, designed, soldered and running a motor."></picture>
 
 ## Running on the bench
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/demo-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/demo-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/demo-dark.svg">
-  <img src="assets/demo.svg" width="100%" alt="Left: the motor running in open loop. Right: the driver board wired to an STM32 Nucleo board and the motor.">
-</picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/demo-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/demo-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/demo-dark.svg"><img src="assets/demo.svg" width="100%" alt="Left: the motor running in open loop. Right: the driver board wired to an STM32 Nucleo board and the motor."></picture>
 
 The motor turning in open loop, and the full setup: driver board, STM32 Nucleo and gimbal motor. The bench supply showed 12.0 V and 0.06 A during this run, with nothing attached to the shaft.
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stats-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/stats-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats.svg" width="100%" alt="Power MOSFETs in three half-bridges: 6. Phases with inline current sensing: 3. Board size in mm, two layers: 65 × 60. 0.06 A in open loop, no load: 12 V.">
-</picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stats-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/stats-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats.svg" width="100%" alt="Power MOSFETs in three half-bridges: 6. Phases with inline current sensing: 3. Board size in mm, two layers: 65 × 60. 0.06 A in open loop, no load: 12 V."></picture>
 
 ## Status
 
